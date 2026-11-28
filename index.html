@@ -40,9 +40,9 @@
     <script>
 
         const apiKey = "d1b24c5e79ef778b323193d498498999";
-        const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=New%20York";
+        const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=;
 
-        async function checkWeather(){
+        async function checkWeather(city){
             const response = await fetch(apiUrl + `&appid=${apiKey}`);
             var data = await response.json();
 
