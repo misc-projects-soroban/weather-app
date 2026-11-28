@@ -42,8 +42,10 @@
         const apiKey = "d1b24c5e79ef778b323193d498498999";
         const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 
+        const searchBox
+
         async function checkWeather(city){
-            const response = await fetch(apiUrl + `&appid=${apiKey}`);
+            const response = await fetch(apiUrl + city + `&appid=${apiKey}`);
             var data = await response.json();
 
             console.log(data);
