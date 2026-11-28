@@ -7,3 +7,7 @@
 body {
     background: #141313;
 }
+.card{
+    width: 90%;
+    max-width: 470px;
+}
