@@ -10,7 +10,7 @@ body {
 .card{
     width: 90%;
     max-width: 470px;
-    background: linear-gradient(175deg, #00feba, #20ce1a);
+    background: linear-gradient(175deg, #00feba, #1e20be);
     color: #fff;
     margin: 100px auto 0;
     border-radius: 20px;
